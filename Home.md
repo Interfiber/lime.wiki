@@ -4,4 +4,4 @@
 <img src="https://github.com/Interfiber/lime/actions/workflows/makefile.yml/badge.svg">
 <img src="https://img.shields.io/badge/License-MIT-yellow">
 </p>
-![Lime Demo](https://raw.githubusercontent.com/Interfiber/lime/main/demo.gif)
+<img src="https://raw.githubusercontent.com/Interfiber/lime/main/demo.gif">
