@@ -11,3 +11,4 @@
 
 
 ## Install with a pkg
+Installing via a package installer is the recommended installation method because it will setup everything you need, and it does not require the xcode build tools installed. To install via the package installer visit the [Releases Page](https://github.com/Interfiber/lime/releases) and find the latest stable version, or install the [Test Release](https://github.com/Interfiber/lime/releases/tag/testversion]. Then download the ```Lime.Installer.pkg```
