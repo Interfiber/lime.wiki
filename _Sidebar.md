@@ -1,3 +1,3 @@
 # Lime Docs
 
-![Homepage](Homepage.md)
+![Homepage](https://github.com/Interfiber/lime/wiki)
