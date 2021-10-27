@@ -45,5 +45,8 @@ All of the code should follow this style guide. Expand this as needed
 ## Keeping 3rd party libraries out of the code
 3rd party libraries can be helpful when developing programs, but to keep the codebase a small as possible, and to prevent users from running into ```Dylib not found``` errors it can help to keep 3rd party libraries out of the code. But if you need them you can use the guide below
 
-## Header Only
-Some libraries(like the ini library lime uses) can be installed with only header files. These are ideal because they can be compiled into the program
+### Header Only
+Some libraries(like the ini library lime uses) can be installed with only header files. These are ideal because they can be compiled into the program, and they don't require a file to be present on the system.
+
+### Dynamic Libraries
+You'll need to find some way to compile these into the executable, I don't know how.
