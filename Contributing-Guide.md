@@ -41,3 +41,6 @@ All of the code should follow this style guide. Expand this as needed
 |-:|:-|
 |Lowercase files names|All file names should be lowercase.|
 |Snakcase for varibles, functions, and filenames|All filenames, functions, and varibles should use [Snake Case](https://en.wikipedia.org/wiki/Snake_case)|
+
+## Keeping 3rd party libraries out of the code
+Why!!? You may say!
