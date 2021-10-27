@@ -12,6 +12,7 @@ To build lime you will need to install xcode, not just the cli tools but the ent
 ```bash
 git clone https://github.com/Interfiber/lime.git
 ```
+
 This will clone the lime repo onto you're local machine. Then to start the build ```cd``` into the cloned folder, and run the following command:
 ```bash
 mkdir bin && make build
@@ -27,3 +28,16 @@ cp ../LICENSE payloads/default/LICENSE.txt
 pak build
 ```
 Then the installer should be built into the ```build``` folder.
+
+## Creating Issues
+When creating a issue please fill out the template to the best of you're ability, or the issue will be closed. Issues must be descriptive of what the issue is, dont just be like ```My macro isn't working```. If more info is required it will be requested.
+
+## Creating Pull Requests
+When creating pull requests you will need to provide a description of what the added code does. All code must follow the style guide(below), and try to keep 3rd party libraries out of the code IF POSSIBLE. If you're code does require a 3rd party library you are also responsible for editing the build scripts to build the librarys into the executable, and adding the git submodule to the repo. If you're pull request gets merged it may take a few days for it to end up in the built version.
+
+## C Style Guide
+All of the code should follow this style guide. Expand this as needed
+|Style|Explanation|
+|-:|:-|
+|Lowercase files names|All file names should be lowercase.|
+|Snakcase for varibles, functions, and filenames|All filenames, functions, and varibles should use [Snake Case](https://en.wikipedia.org/wiki/Snake_case)|
