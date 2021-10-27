@@ -43,4 +43,7 @@ All of the code should follow this style guide. Expand this as needed
 |Snakcase for varibles, functions, and filenames|All filenames, functions, and varibles should use [Snake Case](https://en.wikipedia.org/wiki/Snake_case)|
 
 ## Keeping 3rd party libraries out of the code
-Why!!? You may say!
+3rd party libraries can be helpful when developing programs, but to keep the codebase a small as possible, and to prevent users from running into ```Dylib not found``` errors it can help to keep 3rd party libraries out of the code. But if you need them you can use the guide below
+
+## Header Only
+Some libraries(like the ini library lime uses) can be installed with only header files. These are ideal because they can be compiled into the program
