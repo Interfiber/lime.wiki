@@ -13,5 +13,8 @@ click_mouse = 100
 ```
 The ```rate``` varible declares the amount of milliseconds between every tick. When a tick occurs it will execute the macro, like clicking the mouse.
 
+## Remotly terminate the macro
+When lime is running it will setup a keybind to quit lime, the keybind is ```Esc+Q```.
+
 ## Using the GUI editor
 The GUI editor is a work in progress. Please check back later.
